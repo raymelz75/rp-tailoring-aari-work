@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<meta name="theme-color" content="#3a0925">
+<meta name="robots" content="noindex, nofollow"><!-- demo preview: remove when the client confirms details -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:image" content="assets/img/hero/bridal.webp">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=Great+Vibes&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v={{v}}">
+<script>document.documentElement.classList.add('js');</script>
+{{head}}
+</head>
+<body class="{{bodyClass}}">
+{{sprite}}
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-msgs" data-ticker>
+      <p class="on"><b>Bridal season:</b> book your aari work blouse at least 3 weeks before the wedding</p>
+      <p><b>Tailoring classes:</b> new batches start every month. Enquire today</p>
+      <p><b>Order on WhatsApp:</b> send a photo of any design to 91591 99806</p>
+    </div>
+    <div class="tb-links">
+      <a href="tel:{{tel}}"><svg class="i"><use href="#i-phone"/></svg>{{phone}}</a>
+      <a class="tb-addr" href="contact.html#visit"><svg class="i"><use href="#i-pin"/></svg>{{address}}</a>
+    </div>
+  </div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-row">
+    <button class="icon-btn nav-open" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false" data-nav-open><svg class="i"><use href="#i-menu"/></svg></button>
+    <a class="brand" href="index.html" aria-label="RP Tailoring and Aari Work, home">
+      {{logo}}
+      <span class="brand-txt"><span class="brand-name">Tailoring <em>&amp;</em> Aari Work</span><span class="brand-tag">Stitching dreams, creating elegance</span></span>
+    </a>
+    <form class="search" action="shop.html" method="get" role="search">
+      <svg class="i"><use href="#i-search"/></svg>
+      <input type="search" name="q" placeholder="Search aari blouses, silk sarees, lehengas…" aria-label="Search products" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="hdr-actions">
+      <a class="hdr-call" href="tel:{{tel}}"><span class="ring"><svg class="i"><use href="#i-phone"/></svg></span><span><small>Call the studio</small>{{phone}}</span></a>
+      <a class="icon-btn" href="wishlist.html" aria-label="Wishlist"><svg class="i"><use href="#i-heart"/></svg><span class="count zero" data-wish-count>0</span></a>
+      <button class="icon-btn" type="button" aria-label="Open shopping bag" data-cart-open><svg class="i"><use href="#i-bag"/></svg><span class="count zero" data-cart-count>0</span></button>
+    </div>
+  </div>
+  <nav class="nav" id="nav" aria-label="Main">
+    <div class="nav-hd">
+      <a class="brand" href="index.html" aria-label="RP Tailoring and Aari Work, home">{{logo}}<span class="brand-txt"><span class="brand-name">Tailoring <em>&amp;</em> Aari Work</span></span></a>
+      <button class="icon-btn" type="button" aria-label="Close menu" data-nav-close><svg class="i"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="wrap nav-row">
+      <ul>
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="shop.html" data-nav="shop">Shop All</a></li>
+        <li><a href="aari-work.html" data-nav="aari">Aari Work</a></li>
+        <li><a href="saree-hub.html" data-nav="saree">Saree Hub</a></li>
+        <li><a href="boutique.html" data-nav="boutique">Boutique</a></li>
+        <li><a href="tailoring-classes.html" data-nav="classes">Tailoring Classes</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="contact.html#enquire"><svg class="i"><use href="#i-ruler"/></svg>Book a fitting</a>
+    </div>
+    <div class="nav-ft">
+      <a class="btn btn-primary" href="tel:{{tel}}"><svg class="i"><use href="#i-phone"/></svg>Call {{phone}}</a>
+      <a class="btn btn-wa" href="{{wa}}" data-wa="Hi RP Tailoring and Aari Work, I'd like to know more about your designs." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>WhatsApp us</a>
+    </div>
+  </nav>
+</header>
+<div class="nav-overlay" data-nav-close></div>
+
+<main id="main">

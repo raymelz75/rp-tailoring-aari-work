@@ -1,0 +1,69 @@
+<!--{
+  "title": "Shop All | RP Tailoring and Aari Work",
+  "desc": "Shop aari work blouses, Kanchipuram and soft silk sarees, bridal lehengas, salwar suits, kids pattu pavadai and custom stitching from RP Tailoring and Aari Work.",
+  "nav": "shop",
+  "bodyClass": "shop"
+}-->
+<section class="page-hero short">
+  <img src="assets/img/gallery/fabric-store.webp" alt="" aria-hidden="true">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span id="shop-crumb">Shop All</span></nav>
+    <p class="script">The RP collection</p>
+    <h1 id="shop-title">Shop All</h1>
+    <p class="lead" id="shop-sub">Hand-done aari work, silk sarees, boutique wear and custom stitching, made in our studio.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap shop-layout">
+    <form class="filters" id="filters" aria-label="Filter products" onsubmit="return false">
+      <div class="filters-hd"><h2>Filters</h2><button class="icon-btn" type="button" aria-label="Close filters" data-filters-close><svg class="i"><use href="#i-close"/></svg></button></div>
+      <fieldset class="f-group" style="border:0;margin:0;padding-left:0;padding-right:0"><legend class="sr">Category</legend><h3>Category</h3><div id="f-cats"></div></fieldset>
+      <fieldset class="f-group" style="border:0;margin:0;padding-left:0;padding-right:0"><legend class="sr">Price</legend><h3>Price</h3><div id="f-price"></div></fieldset>
+      <fieldset class="f-group" style="border:0;margin:0;padding-left:0;padding-right:0"><legend class="sr">Availability</legend><h3>Availability</h3>
+        <label class="f-opt"><input type="radio" name="avail" value="ready"><span>Ready to take home</span></label>
+        <label class="f-opt"><input type="radio" name="avail" value="made"><span>Made to order</span></label>
+      </fieldset>
+      <div style="display:grid;gap:10px;margin-top:8px">
+        <button class="btn btn-ghost btn-sm" type="button" data-filters-reset>Clear all filters</button>
+        <button class="btn btn-primary btn-sm btn-filter-apply" type="button" data-filters-close>Show results</button>
+      </div>
+    </form>
+    <div class="nav-overlay filters-overlay" data-filters-close></div>
+
+    <div class="shop-main">
+      <div class="shop-bar">
+        <button class="btn-filter" type="button" data-filters-open><svg class="i"><use href="#i-filter"/></svg>Filters</button>
+        <p data-shop-count></p>
+        <label class="sort">Sort by
+          <select data-sort>
+            <option value="featured">Featured</option>
+            <option value="new">New arrivals</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="off">Biggest discount</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips-active" id="chips"></div>
+      <div class="grid grid-3" id="shop-grid"></div>
+      <div class="shop-empty" id="shop-empty" hidden>
+        <h3>No designs match those filters</h3>
+        <p class="muted">Try removing a filter, or WhatsApp us a photo. We can make almost any design to order.</p>
+        <button class="btn btn-primary" type="button" data-filters-reset>Clear all filters</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <p class="script">Can’t find your design?</p>
+    <h2>Send us a photo. We’ll make it for you.</h2>
+    <p>From reception blouses to kids’ pattu pavadai, share a picture on WhatsApp and we’ll quote a price and timeline.</p>
+    <div class="btns">
+      <a class="btn btn-wa" href="{{wa}}" data-wa="Hi RP Tailoring and Aari Work, I have a design I'd like made. Sharing a photo here." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>WhatsApp a design</a>
+      <a class="btn btn-line-light" href="tel:{{tel}}"><svg class="i"><use href="#i-phone"/></svg>{{phone}}</a>
+    </div>
+  </div>
+</section>

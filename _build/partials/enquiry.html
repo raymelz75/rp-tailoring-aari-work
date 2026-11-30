@@ -1,0 +1,39 @@
+<section class="sec" id="enquire">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="form-card" data-reveal>
+        <p class="script">{{formKicker}}</p>
+        <h2>{{formTitle}}</h2>
+        <p>{{formText}}</p>
+        <form class="enquiry-form" data-service="{{service}}" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="e-name">Your name <i>*</i></label><input id="e-name" name="name" type="text" autocomplete="name" required><span class="msg">Please enter your name</span></div>
+            <div class="field"><label for="e-phone">Phone number <i>*</i></label><input id="e-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="10-digit mobile number" required><span class="msg">Enter a valid 10-digit mobile number</span></div>
+            <div class="field"><label for="e-service">Service you need <i>*</i></label>
+              <select id="e-service" name="service" required>
+                <option value="">Select a service</option>
+                <option value="classes">Tailoring Classes</option>
+                <option value="boutique">Boutique: custom stitching</option>
+                <option value="aari">Aari Work</option>
+                <option value="saree">Saree Hub</option>
+                <option value="other">Something else</option>
+              </select><span class="msg">Please choose a service</span></div>
+            <div class="field"><label for="e-date">Preferred visit date</label><input id="e-date" name="date" type="date"></div>
+            <div class="field full"><label for="e-msg">Message</label><textarea id="e-msg" name="message" placeholder="{{formHint}}"></textarea></div>
+          </div>
+          <div class="form-foot"><button class="btn btn-primary" type="submit">Send enquiry<svg class="i"><use href="#i-arrow"/></svg></button><small>We never share your number.</small></div>
+        </form>
+      </div>
+      <aside class="info-card" id="visit" data-reveal>
+        <h3>Visit the studio</h3>
+        <ul class="info-list">
+          <li><span class="ring"><svg class="i"><use href="#i-pin"/></svg></span><span><small>Address</small><span>{{address}}, {{city}}</span></span></li>
+          <li><span class="ring"><svg class="i"><use href="#i-phone"/></svg></span><span><small>Call</small><a href="tel:{{tel}}">{{phone}}</a></span></li>
+          <li><span class="ring"><svg class="i"><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><a href="{{wa}}" data-wa="Hi RP Tailoring and Aari Work, I'd like to know more about your designs." target="_blank" rel="noopener">Chat with us</a></span></li>
+          <li><span class="ring"><svg class="i"><use href="#i-clock"/></svg></span><span><small>Open</small><span>{{hours}}</span></span></li>
+        </ul>
+        <div class="map"><iframe title="Map to RP Tailoring and Aari Work" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Mudiyanur+Road,+{{city}},+Tamil+Nadu&amp;output=embed"></iframe></div>
+      </aside>
+    </div>
+  </div>
+</section>

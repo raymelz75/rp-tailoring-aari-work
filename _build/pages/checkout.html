@@ -1,0 +1,56 @@
+<!--{
+  "title": "Checkout | RP Tailoring and Aari Work",
+  "desc": "Place your order with RP Tailoring and Aari Work. Choose studio pickup or home delivery and pay at the studio or on delivery.",
+  "nav": "shop",
+  "bodyClass": "checkout"
+}-->
+<section class="sec" style="padding-top:34px">
+  <div class="wrap">
+    <nav class="crumbs crumbs-dark" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="cart.html">Bag</a><span aria-hidden="true">/</span><span>Checkout</span></nav>
+    <div id="checkout-wrap">
+      <div class="sec-head split" style="margin-bottom:28px">
+        <div><p class="script">Secure &amp; simple</p><h1 style="font-size:clamp(1.8rem,3.2vw,2.5rem);margin:0">Checkout</h1></div>
+        <a class="link-arrow" href="cart.html">Back to bag<svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="cart-layout">
+        <form id="checkout-form" novalidate>
+          <div class="co-sec">
+            <h2><span>1</span>Your details</h2>
+            <p>We’ll call this number to confirm measurements and the ready date.</p>
+            <div class="form-grid">
+              <div class="field"><label for="c-name">Full name <i>*</i></label><input id="c-name" name="name" type="text" autocomplete="name" required><span class="msg">Please enter your name</span></div>
+              <div class="field"><label for="c-phone">Mobile number <i>*</i></label><input id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" required><span class="msg">Enter a valid 10-digit mobile number</span></div>
+              <div class="field full"><label for="c-email">Email (optional)</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
+            </div>
+          </div>
+          <div class="co-sec">
+            <h2><span>2</span>Pickup or delivery</h2>
+            <div class="radio-cards">
+              <label class="radio-card"><input type="radio" name="delivery" value="pickup" checked><span><span><b>Studio pickup</b><small>Collect from Sathya Nagar, Mudiyanur Road, with a trial fitting.</small></span><em>Free</em></span></label>
+              <label class="radio-card"><input type="radio" name="delivery" value="home"><span><span><b>Home delivery</b><small>Courier anywhere in Tamil Nadu after the final fitting.</small></span><em>₹99</em></span></label>
+            </div>
+            <div id="addr-fields" hidden>
+              <div class="form-grid">
+                <div class="field full"><label for="c-addr">Address <i>*</i></label><input id="c-addr" name="address" type="text" autocomplete="street-address"><span class="msg">Please enter your address</span></div>
+                <div class="field"><label for="c-town">Town / city <i>*</i></label><input id="c-town" name="town" type="text" autocomplete="address-level2"><span class="msg">Please enter your town</span></div>
+                <div class="field"><label for="c-pin">PIN code <i>*</i></label><input id="c-pin" name="pin" type="text" inputmode="numeric" maxlength="6" autocomplete="postal-code"><span class="msg">Enter a 6-digit PIN code</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="co-sec">
+            <h2><span>3</span>Payment</h2>
+            <p>No online payment. Choose how you’d like to pay once your order is ready.</p>
+            <div class="radio-cards">
+              <label class="radio-card"><input type="radio" name="pay" value="cod" checked><span><span><b>Pay at pickup or delivery</b><small>Cash or UPI when you collect your order.</small></span></span></label>
+              <label class="radio-card"><input type="radio" name="pay" value="upi"><span><span><b>UPI after confirmation</b><small>We share our UPI ID after the confirmation call.</small></span></span></label>
+            </div>
+            <div class="field full" style="margin-top:18px"><label for="c-notes">Notes for the tailor (optional)</label><textarea id="c-notes" name="notes" placeholder="Occasion date, design changes, measurements you’d like us to know…"></textarea></div>
+            <p class="demo-note"><svg class="i"><use href="#i-info"/></svg><span>Placing the order doesn’t charge you anything. We call to confirm every detail first.</span></p>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" style="min-height:56px">Place order<svg class="i"><use href="#i-arrow"/></svg></button>
+        </form>
+        <aside class="summary" id="checkout-summary"></aside>
+      </div>
+    </div>
+  </div>
+</section>
